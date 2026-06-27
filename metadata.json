@@ -1,0 +1,6 @@
+{
+  "name": "StudyVerse",
+  "description": "Your AI Study Companion That Understands You",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

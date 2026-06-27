@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-headline: "Geist", system-ui, sans-serif;
+  --color-primary: #006877;
+  --color-primary-container: #47cde6;
+  --color-secondary: #3a656e;
+  --color-tertiary: #feab4e;
+  --color-surface: #0b1326;
+  --color-surface-card: #171f33;
+}
+
+body {
+  background-color: #0b1326;
+  color: #dae2fd;
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+}
+
+.glass-panel {
+  background: rgba(23, 31, 51, 0.75);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ambient-glow {
+  box-shadow: 0 0 40px -10px rgba(71, 205, 230, 0.35);
+}
+
+.ambient-glow-amber {
+  box-shadow: 0 0 35px -5px rgba(254, 171, 78, 0.35);
+}
+
+.nav-glass {
+  background: rgba(11, 19, 38, 0.85);
+  backdrop-filter: blur(20px);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-16px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.text-gradient-primary {
+  background: linear-gradient(135deg, #c3c0ff 0%, #4edea3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0b1326;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
